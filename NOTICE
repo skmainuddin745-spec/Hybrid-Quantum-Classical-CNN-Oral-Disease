@@ -1,0 +1,19 @@
+AUTHORSHIP, COPYRIGHT & CRYPTOGRAPHIC PROVENANCE NOTICE
+Repository : https://github.com/skmainuddin745-spec/Hybrid-Quantum-Classical-CNN-Oral-Disease
+Author     : SK Mainuddin (sk.mainuddin745@gmail.com)
+Copyright  : (c) 2026 SK Mainuddin. All Rights Reserved.
+Sealed UTC : 2026-12-30T14:41:33Z
+Policy     : Restricted Read-Only Academic Inspection | No Copying, Derivatives, Commercial Use, or AI/ML/TDM Ingestion
+
+================================================================================
+SHA-256 FILE PROVENANCE MANIFEST (9 files)
+================================================================================
+d31fe216bf3fd04fcb501390901afbb0ec811881300562c9d5f3320bded7cb96  .gitignore
+16978b6c95d08aec3ebe5d4f7c82df27ed9b1a70658a707090c7e88f19856138  README.md
+f2e2e5d6c313d0272fb376c6cda3d7d0f25d2b6fbd77c8f6a54b919b3d1a3666  docs/Cover Letter.docx
+4d800364a33e168f1a9ac1fbafd283b3ec9471966eef619fb649030e0909cd33  docs/Supplementary.docx
+83886b0b9e4fee336ea2b82b1a8e01f188ac0fb2119c91e13318b72c349b1d14  notebooks/best-possible-model-82-98.ipynb
+d105fc47a3491af395674b392280c7eb7ddfaec86c44b24fd1f44a4cbbe6e91f  notebooks/efficientnet-b3.ipynb
+d161c9e1f7537204cd4709ebb43218368279332006fe700bf48e63064660f5ce  notebooks/hybrid_qcnn_main.ipynb
+4d12183123afe0470e14fa21020315bdba8a8c94d84fe325875a5ce5254c214a  notebooks/inceptionresnetv2.ipynb
+d0b8f13c01c265ae18d10df6c3948057a408ab816434519446a845cec2fb2db1  notebooks/resnet50.ipynb
